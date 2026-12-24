@@ -1,3 +1,11 @@
+This LED ornament has 10 les housed in a ornament style casing as such:
+<img width="647" height="646" alt="Screenshot 2026-12-24 160740" src="https://github.com/user-attachments/assets/10f6fcc5-fe42-49a1-96ba-2b55655a0129" />
+
+it is divided into two parts the lid and the pcb housing both lock with small teeth as such <img width="302" height="225" alt="Screenshot 2026-12-24 160804" src="https://github.com/user-attachments/assets/ac509eff-5f2a-448a-bef0-00c4fdacc4c9" />
+
+
+
+
 
 here is pcb schematic :
 
