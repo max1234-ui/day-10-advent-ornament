@@ -8,7 +8,7 @@ The housing will fit the 80 mm pcb like so with two pins on the first part of ho
 and as seen you have a hole to hang it on ANYTHING..
 
 
-
+checkout the printables page for the 3d models https://www.printables.com/model/1975749-led-ornament
 
 here is pcb schematic :
 
