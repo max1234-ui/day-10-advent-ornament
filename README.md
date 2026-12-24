@@ -3,6 +3,9 @@ This LED ornament has 10 les housed in a ornament style casing as such:
 
 it is divided into two parts the lid and the pcb housing both lock with small teeth as such <img width="302" height="225" alt="Screenshot 2026-12-24 160804" src="https://github.com/user-attachments/assets/ac509eff-5f2a-448a-bef0-00c4fdacc4c9" />
 
+The housing will fit the 80 mm pcb like so with two pins on the first part of housing that will align it correctly 
+<img width="981" height="683" alt="Screenshot 2026-12-24 160814" src="https://github.com/user-attachments/assets/193ce63d-f06f-4f3d-a638-3d599e291581" />
+and as seen you have a hole to hang it on ANYTHING..
 
 
 
